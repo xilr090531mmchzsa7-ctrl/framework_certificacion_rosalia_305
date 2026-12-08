@@ -1,0 +1,126 @@
+body {
+    background-color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+.tablero {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.ficha {
+    width: 80px;
+    height: 160px;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color:violet;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+.lado {
+    height: 50%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    place-items: center;
+}
+
+.division {
+    border-top: 2px solid black;
+    width: 100%;
+}
+
+.lado span {
+    width: 9px;
+    height: 9px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+/* Ficha de 1 */
+
+.uno span:nth-child(1) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+/* Ficha de 5 */
+
+.cinco span:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.cinco span:nth-child(2) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.cinco span:nth-child(3) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.cinco span:nth-child(4) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.cinco span:nth-child(5) {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+/* Ficha de 3 */
+
+.tres span:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.tres span:nth-child(2) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.tres span:nth-child(3) {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+/* Ficha de 6 */
+
+.seis span:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.seis span:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.seis span:nth-child(3) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.seis span:nth-child(4) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.seis span:nth-child(5) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.seis span:nth-child(6) {
+    grid-column: 3;
+    grid-row: 3;
+}
